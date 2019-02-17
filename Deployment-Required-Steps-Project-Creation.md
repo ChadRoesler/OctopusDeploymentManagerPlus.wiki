@@ -19,3 +19,5 @@ Create a Project in that Group with a name of your choosing, usually referring t
 *Really any  works here
 
 3. Create a Release with the version of your choosing.
+
+4. Add this to the Config file AppSetting: RequiredStepsProject
